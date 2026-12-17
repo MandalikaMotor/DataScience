@@ -1,0 +1,313 @@
+kode,nama,kategori,harga_beli,harga_jual,stok_awal,stok_minimum,is_jasa,is_active
+SP-001,Aki,Kelistrikan,163000,215000,18,4,FALSE,TRUE
+SP-002,Aki Bellford,Kelistrikan,140500,195000,27,7,FALSE,TRUE
+SP-003,Aki GTZ,Kelistrikan,173000,235000,18,4,FALSE,TRUE
+SP-004,Aki Incoe,Kelistrikan,154000,210000,24,6,FALSE,TRUE
+SP-005,Arang Starter AHM,Kelistrikan,26500,35000,16,4,FALSE,TRUE
+SP-006,As Pulley CVT,CVT & Transmisi,110500,145000,25,6,FALSE,TRUE
+SP-007,AS Roda Belakang,Ban & Roda,35000,45000,27,7,FALSE,TRUE
+SP-008,As Roda Depan,Ban & Roda,32500,45000,27,7,FALSE,TRUE
+SP-009,As Shock AHM,Shockbreaker & Kaki,85500,115000,16,4,FALSE,TRUE
+SP-010,As Shock Depan AHM,Shockbreaker & Kaki,83000,115000,10,3,FALSE,TRUE
+SP-011,As Shock KZL,Shockbreaker & Kaki,84500,115000,10,3,FALSE,TRUE
+SP-012,Ban Dalam,Ban & Roda,28500,38000,12,3,FALSE,TRUE
+SP-013,Ban Dalam 70x17 IRC,Ban & Roda,27500,38000,19,5,FALSE,TRUE
+SP-014,Ban Dalam 80x12,Ban & Roda,28000,38000,21,5,FALSE,TRUE
+SP-015,Ban Luar 100x14,Ban & Roda,201000,265000,20,5,FALSE,TRUE
+SP-016,Ban Luar 140 x 14 IRC,Ban & Roda,290000,385000,23,6,FALSE,TRUE
+SP-017,Ban Luar 275x12,Ban & Roda,194500,265000,26,6,FALSE,TRUE
+SP-018,Ban Luar 70x17,Ban & Roda,139500,185000,13,3,FALSE,TRUE
+SP-019,Ban Luar 80x14 IRC,Ban & Roda,157500,205000,19,5,FALSE,TRUE
+SP-020,Ban Luar 80x17,Ban & Roda,147500,205000,20,5,FALSE,TRUE
+SP-021,Ban Luar 90x14,Ban & Roda,180500,235000,12,3,FALSE,TRUE
+SP-022,Ban Luar 90x17,Ban & Roda,179000,235000,23,6,FALSE,TRUE
+SP-023,Ban Luar Corsa,Ban & Roda,166500,225000,13,3,FALSE,TRUE
+SP-024,Ban Luar FDR,Ban & Roda,164000,225000,11,3,FALSE,TRUE
+SP-025,Ban Luar Swallow,Ban & Roda,163500,210000,29,7,FALSE,TRUE
+SP-026,Batok Depan,Knalpot & Body,70500,95000,20,5,FALSE,TRUE
+SP-027,Baut,Aksesoris & Baut,7500,10000,26,6,FALSE,TRUE
+SP-028,Baut Busi,Aksesoris & Baut,8500,12000,23,6,FALSE,TRUE
+SP-029,Baut CVT,Aksesoris & Baut,7500,10000,24,6,FALSE,TRUE
+SP-030,Baut Klep NPP,Mesin & Gasket,41500,55000,25,6,FALSE,TRUE
+SP-031,Baut Knalpot,Aksesoris & Baut,7500,10000,23,6,FALSE,TRUE
+SP-032,Baut M4,Aksesoris & Baut,7500,10000,13,3,FALSE,TRUE
+SP-033,Baut Master,Aksesoris & Baut,7500,10000,28,7,FALSE,TRUE
+SP-034,Baut Roda,Aksesoris & Baut,8000,10000,27,7,FALSE,TRUE
+SP-035,Baut Tutup Shock,Aksesoris & Baut,7500,10000,17,4,FALSE,TRUE
+SP-036,Bearing Ball,Bearing & Seal,26500,35000,35,9,FALSE,TRUE
+SP-037,Bearing CVT Aerox,Bearing & Seal,34500,45000,19,5,FALSE,TRUE
+SP-038,Bearing CVT Beat,Bearing & Seal,34000,45000,22,6,FALSE,TRUE
+SP-039,Bearing CVT Mio,Bearing & Seal,34500,45000,20,5,FALSE,TRUE
+SP-040,Bearing CVT NMAX,Bearing & Seal,34000,45000,22,6,FALSE,TRUE
+SP-041,Bearing CVT Scoopy,Bearing & Seal,34500,45000,23,6,FALSE,TRUE
+SP-042,Bearing CVT Vario,Bearing & Seal,32500,45000,26,6,FALSE,TRUE
+SP-043,Bearing NSK,Bearing & Seal,25500,35000,27,7,FALSE,TRUE
+SP-044,Bearing Pulley,Bearing & Seal,33000,45000,23,6,FALSE,TRUE
+SP-045,Bendix Starter,Kelistrikan,79500,110000,22,6,FALSE,TRUE
+SP-046,Blok Seker,Mesin & Gasket,312000,425000,5,3,FALSE,TRUE
+SP-047,Bohlam Lampu Depan NMAX,Kelistrikan,25500,35000,16,4,FALSE,TRUE
+SP-048,Bohlam Lampu Depan Scoopy,Kelistrikan,26000,35000,32,8,FALSE,TRUE
+SP-049,Bohlam Lampu Depan Vario,Kelistrikan,26500,35000,28,7,FALSE,TRUE
+SP-050,Bohlam Lampu Rem Beat,Kelistrikan,11000,15000,21,5,FALSE,TRUE
+SP-051,Bohlam Lampu Rem Mio,Kelistrikan,11000,15000,22,6,FALSE,TRUE
+SP-052,Bohlam Lampu Rem Vario,Kelistrikan,11000,15000,22,6,FALSE,TRUE
+SP-053,Bohlam Lampu Sein,Kelistrikan,7500,10000,30,8,FALSE,TRUE
+SP-054,Bohlam Lampu Sein Beat,Kelistrikan,8000,10000,28,7,FALSE,TRUE
+SP-055,Bohlam Lampu Sein Mio,Kelistrikan,7500,10000,21,5,FALSE,TRUE
+SP-056,Bohlam Lampu Sein NMAX,Kelistrikan,7500,10000,18,4,FALSE,TRUE
+SP-057,Bohlam Lampu Sein PCX,Kelistrikan,7500,10000,19,5,FALSE,TRUE
+SP-058,Bohlam Lampu Sein Vario,Kelistrikan,7500,10000,28,7,FALSE,TRUE
+SP-059,Bohlam Lampu Stop,Kelistrikan,11000,15000,17,4,FALSE,TRUE
+SP-060,Boost Valve,Mesin & Gasket,63000,85000,29,7,FALSE,TRUE
+SP-061,Bosh Shock,Shockbreaker & Kaki,23500,30000,20,5,FALSE,TRUE
+SP-062,Box Filter,Filter & Bahan Bakar,57000,75000,31,8,FALSE,TRUE
+SP-063,Brush Set,Kelistrikan,26500,35000,17,4,FALSE,TRUE
+SP-064,Budukan Spion,Aksesoris & Baut,13500,18000,17,4,FALSE,TRUE
+SP-065,Bushing Swing Arm,Shockbreaker & Kaki,23000,30000,20,5,FALSE,TRUE
+SP-066,Busi,Kelistrikan,15500,20000,27,7,FALSE,TRUE
+SP-067,Busi Bosch,Kelistrikan,14500,20000,25,6,FALSE,TRUE
+SP-068,Busi Champion,Kelistrikan,14500,20000,19,5,FALSE,TRUE
+SP-069,Busi Denso,Kelistrikan,15000,20000,19,5,FALSE,TRUE
+SP-070,Busi Federal,Kelistrikan,14500,20000,22,6,FALSE,TRUE
+SP-071,Busi GL NGK,Kelistrikan,18500,25000,25,6,FALSE,TRUE
+SP-072,Busi Panjang NGK,Kelistrikan,19500,25000,32,8,FALSE,TRUE
+SP-073,Busi Pendek,Kelistrikan,15500,20000,12,3,FALSE,TRUE
+SP-074,Busi Pendek HHM,Kelistrikan,15000,20000,18,4,FALSE,TRUE
+SP-075,Busi Racing TDR,Kelistrikan,34000,45000,18,4,FALSE,TRUE
+SP-076,Camshaft,Mesin & Gasket,145000,195000,12,3,FALSE,TRUE
+SP-077,Cangklong,Kelistrikan,19500,25000,23,6,FALSE,TRUE
+SP-078,CDI Beat,Kelistrikan,164500,220000,17,4,FALSE,TRUE
+SP-079,CDI Jupiter Z,Kelistrikan,162000,220000,30,8,FALSE,TRUE
+SP-080,CDI Mio,Kelistrikan,161500,220000,15,4,FALSE,TRUE
+SP-081,CDI NMAX,Kelistrikan,241000,320000,30,8,FALSE,TRUE
+SP-082,CDI Rextor,Kelistrikan,331000,450000,19,5,FALSE,TRUE
+SP-083,CDI Satria FU,Kelistrikan,241500,320000,27,7,FALSE,TRUE
+SP-084,CDI Vario,Kelistrikan,170500,220000,22,6,FALSE,TRUE
+SP-085,Cover Body Set,Knalpot & Body,238000,320000,14,4,FALSE,TRUE
+SP-086,Dinamo,Kelistrikan,143000,195000,29,7,FALSE,TRUE
+SP-087,Dinamo Beat,Kelistrikan,152000,195000,20,5,FALSE,TRUE
+SP-088,Dinamo Mio,Kelistrikan,146500,195000,21,5,FALSE,TRUE
+SP-089,Disc Pad,Sistem Rem,32500,45000,16,4,FALSE,TRUE
+SP-090,Filter Bensin,Filter & Bahan Bakar,13000,18000,33,8,FALSE,TRUE
+SP-091,Filter Oli Aspira,Oli & Cairan,40000,55000,15,4,FALSE,TRUE
+SP-092,Filter Udara,Filter & Bahan Bakar,36500,48000,20,5,FALSE,TRUE
+SP-093,Filter Udara Sakura,Filter & Bahan Bakar,37000,48000,20,5,FALSE,TRUE
+SP-094,Filter Udara TDR,Filter & Bahan Bakar,63500,85000,15,4,FALSE,TRUE
+SP-095,Filter Udara Vario,Filter & Bahan Bakar,34500,48000,24,6,FALSE,TRUE
+SP-096,Fitting Lampu Sein,Kelistrikan,18500,25000,20,5,FALSE,TRUE
+SP-097,Fitting YMH,Kelistrikan,19500,25000,18,4,FALSE,TRUE
+SP-098,Flasher Sein,Kelistrikan,19000,25000,18,4,FALSE,TRUE
+SP-099,Footstep Belakang,Aksesoris & Baut,43000,55000,19,5,FALSE,TRUE
+SP-100,Fuel Pump Assy,Filter & Bahan Bakar,204500,265000,13,3,FALSE,TRUE
+SP-101,Gasket Blok Mesin,Mesin & Gasket,18000,25000,25,6,FALSE,TRUE
+SP-102,Gasket Knalpot,Mesin & Gasket,19000,25000,15,4,FALSE,TRUE
+SP-103,Gear Set Depan Belakang,CVT & Transmisi,141000,185000,23,6,FALSE,TRUE
+SP-104,Hand Grip,Aksesoris & Baut,22500,30000,14,4,FALSE,TRUE
+SP-105,Handel Kanan,Aksesoris & Baut,26000,35000,28,7,FALSE,TRUE
+SP-106,Handel Kiri,Aksesoris & Baut,26500,35000,15,4,FALSE,TRUE
+SP-107,Handle Kopling,Aksesoris & Baut,25500,35000,10,3,FALSE,TRUE
+SP-108,Holder Gas,Aksesoris & Baut,22500,30000,24,6,FALSE,TRUE
+SP-109,Injector Mio J,Filter & Bahan Bakar,168000,225000,28,7,FALSE,TRUE
+SP-110,Intake Manifold,Filter & Bahan Bakar,50500,65000,24,6,FALSE,TRUE
+SP-111,Jari-Jari Roda,Ban & Roda,35000,45000,16,4,FALSE,TRUE
+SP-112,Kabel Body Set,Kelistrikan,209500,285000,23,6,FALSE,TRUE
+SP-113,Kabel Busi,Kelistrikan,26500,35000,21,5,FALSE,TRUE
+SP-114,Kabel Kopling Byson,CVT & Transmisi,29000,40000,25,6,FALSE,TRUE
+SP-115,Kaliper Belakang,Sistem Rem,190000,245000,18,4,FALSE,TRUE
+SP-116,Kampas Ganda,CVT & Transmisi,150500,195000,20,5,FALSE,TRUE
+SP-117,Kampas Ganda Aerox,CVT & Transmisi,181000,245000,30,8,FALSE,TRUE
+SP-118,Kampas Ganda NMAX,CVT & Transmisi,186000,245000,27,7,FALSE,TRUE
+SP-119,Kampas Ganda PCX,CVT & Transmisi,185500,245000,18,4,FALSE,TRUE
+SP-120,Kampas Ganda Scoopy,CVT & Transmisi,142000,195000,21,5,FALSE,TRUE
+SP-121,Kampas Ganda TDR,CVT & Transmisi,187500,245000,14,4,FALSE,TRUE
+SP-122,Kampas Ganda Vario,CVT & Transmisi,146500,195000,13,3,FALSE,TRUE
+SP-123,Kampas Kopling FCC,CVT & Transmisi,111000,145000,22,6,FALSE,TRUE
+SP-124,Kampas Kopling Manual,CVT & Transmisi,109000,145000,28,7,FALSE,TRUE
+SP-125,Kampas Kopling SGP,CVT & Transmisi,104500,145000,33,8,FALSE,TRUE
+SP-126,Kampas Rem,Sistem Rem,33500,45000,26,6,FALSE,TRUE
+SP-127,Kampas Rem ASP,Sistem Rem,32500,45000,25,6,FALSE,TRUE
+SP-128,Kampas Rem Belakang,Sistem Rem,35000,45000,20,5,FALSE,TRUE
+SP-129,Kampas Rem Belakang Aspira,Sistem Rem,35000,45000,15,4,FALSE,TRUE
+SP-130,Kampas Rem Belakang Mio,Sistem Rem,34500,45000,21,5,FALSE,TRUE
+SP-131,Kampas Rem Belakang Nissin,Sistem Rem,48000,65000,26,6,FALSE,TRUE
+SP-132,Kampas Rem Belakang Vario,Sistem Rem,32500,45000,28,7,FALSE,TRUE
+SP-133,Kampas Rem Cakram Depan,Sistem Rem,35000,45000,21,5,FALSE,TRUE
+SP-134,Kampas Rem Depan,Sistem Rem,35000,45000,21,5,FALSE,TRUE
+SP-135,Kampas Rem Depan Nissin,Sistem Rem,47000,65000,19,5,FALSE,TRUE
+SP-136,Kampas Rem Depan NMAX,Sistem Rem,48500,65000,22,6,FALSE,TRUE
+SP-137,Kampas Rem Depan PCX,Sistem Rem,47000,65000,27,7,FALSE,TRUE
+SP-138,Kampas Rem TDR,Sistem Rem,50000,65000,24,6,FALSE,TRUE
+SP-139,Karburator Jupiter Z,Filter & Bahan Bakar,187500,245000,12,3,FALSE,TRUE
+SP-140,Karburator Mio,Filter & Bahan Bakar,178500,245000,15,4,FALSE,TRUE
+SP-141,Karburator Revo,Filter & Bahan Bakar,183500,245000,20,5,FALSE,TRUE
+SP-142,Karburator Vega,Filter & Bahan Bakar,184500,245000,25,6,FALSE,TRUE
+SP-143,Karet Ban,Ban & Roda,7500,10000,26,6,FALSE,TRUE
+SP-144,Karet Boot,Aksesoris & Baut,11500,15000,17,4,FALSE,TRUE
+SP-145,Karet Foot Step,Aksesoris & Baut,15000,20000,32,8,FALSE,TRUE
+SP-146,Karet Footstep Belakang,Aksesoris & Baut,14500,20000,20,5,FALSE,TRUE
+SP-147,Karet Gear,CVT & Transmisi,19000,25000,21,5,FALSE,TRUE
+SP-148,Karet Head,Aksesoris & Baut,11500,15000,20,5,FALSE,TRUE
+SP-149,Karet Kick Starter,Aksesoris & Baut,11000,15000,12,3,FALSE,TRUE
+SP-150,Karet Mounting,Aksesoris & Baut,11000,15000,21,5,FALSE,TRUE
+SP-151,Karet Tutup Shock,Shockbreaker & Kaki,14000,18000,13,3,FALSE,TRUE
+SP-152,Karet Vanbelt Bando,CVT & Transmisi,95000,125000,32,8,FALSE,TRUE
+SP-153,Keteng,Mesin & Gasket,56000,75000,23,6,FALSE,TRUE
+SP-154,Kipas Radiator,Mesin & Gasket,41500,55000,32,8,FALSE,TRUE
+SP-155,Kiprok KRS,Kelistrikan,83500,115000,19,5,FALSE,TRUE
+SP-156,Kiprok KVB AHM,Kelistrikan,84500,115000,27,7,FALSE,TRUE
+SP-157,Kiprok KVB TKYM,Kelistrikan,85000,115000,21,5,FALSE,TRUE
+SP-158,Kiprok Mio,Kelistrikan,87000,115000,15,4,FALSE,TRUE
+SP-159,Kiprok NMAX,Kelistrikan,136000,185000,23,6,FALSE,TRUE
+SP-160,Kiprok Rextor,Kelistrikan,135500,185000,31,8,FALSE,TRUE
+SP-161,Kiprok Shindengen,Kelistrikan,134000,185000,25,6,FALSE,TRUE
+SP-162,Kit Rem Belakang,Sistem Rem,26500,35000,10,3,FALSE,TRUE
+SP-163,Klakson,Kelistrikan,33000,45000,21,5,FALSE,TRUE
+SP-164,Klakson Waterproof,Kelistrikan,50500,65000,21,5,FALSE,TRUE
+SP-165,Klem Selang Radiator,Mesin & Gasket,9000,12000,18,4,FALSE,TRUE
+SP-166,Klep FDR,Mesin & Gasket,40000,55000,23,6,FALSE,TRUE
+SP-167,Klep In,Mesin & Gasket,40500,55000,24,6,FALSE,TRUE
+SP-168,Klep Out,Mesin & Gasket,42000,55000,18,4,FALSE,TRUE
+SP-169,Klip,Aksesoris & Baut,7500,10000,13,3,FALSE,TRUE
+SP-170,Klip Kampas Ganda,CVT & Transmisi,11000,15000,27,7,FALSE,TRUE
+SP-171,Koil Racing XP,Kelistrikan,105000,135000,23,6,FALSE,TRUE
+SP-172,Komstir,Bearing & Seal,71500,95000,17,4,FALSE,TRUE
+SP-173,Kunci Pentil,Aksesoris & Baut,9000,12000,14,4,FALSE,TRUE
+SP-174,Laher Arm,Bearing & Seal,27000,35000,20,5,FALSE,TRUE
+SP-175,Laher CVT,Bearing & Seal,34500,45000,14,4,FALSE,TRUE
+SP-176,Laher CVT Aerox,Bearing & Seal,33000,45000,23,6,FALSE,TRUE
+SP-177,Laher CVT Beat/Scoopy,Bearing & Seal,32500,45000,19,5,FALSE,TRUE
+SP-178,Laher CVT Mio/Fino,Bearing & Seal,33500,45000,18,4,FALSE,TRUE
+SP-179,Laher CVT PCX,Bearing & Seal,33500,45000,24,6,FALSE,TRUE
+SP-180,Laher CVT Vario 125,Bearing & Seal,33500,45000,16,4,FALSE,TRUE
+SP-181,Laher Pulley,Bearing & Seal,34500,45000,29,7,FALSE,TRUE
+SP-182,Laher Roda Depan,Bearing & Seal,26500,35000,25,6,FALSE,TRUE
+SP-183,Lampu Sein LED,Kelistrikan,27500,35000,23,6,FALSE,TRUE
+SP-184,Leher Knalpot,Knalpot & Body,61500,85000,20,5,FALSE,TRUE
+SP-185,Lem Gasket,Oli & Cairan,11000,15000,26,6,FALSE,TRUE
+SP-186,Mur Pulley,CVT & Transmisi,11000,15000,10,3,FALSE,TRUE
+SP-187,Mur Roda,Aksesoris & Baut,7500,10000,32,8,FALSE,TRUE
+SP-188,Noken As,Mesin & Gasket,143500,195000,30,8,FALSE,TRUE
+SP-189,Oil Seal Sokar,Bearing & Seal,14500,20000,20,5,FALSE,TRUE
+SP-190,Oli Gardan Matic,Oli & Cairan,13500,18000,22,6,FALSE,TRUE
+SP-191,Oli Mesin AHM Oil,Oli & Cairan,43000,58000,11,3,FALSE,TRUE
+SP-192,Oli Mesin Federal,Oli & Cairan,37000,50000,23,6,FALSE,TRUE
+SP-193,Oli Mesin Motul,Oli & Cairan,70000,95000,25,6,FALSE,TRUE
+SP-194,Oli Mesin MPX2,Oli & Cairan,45000,58000,19,5,FALSE,TRUE
+SP-195,Oli Mesin Top 1,Oli & Cairan,48500,65000,19,5,FALSE,TRUE
+SP-196,Oli Mesin Yamalube,Oli & Cairan,42500,55000,14,4,FALSE,TRUE
+SP-197,One Way Starter Mio,Kelistrikan,83000,110000,24,6,FALSE,TRUE
+SP-198,Oring,Bearing & Seal,14500,20000,13,3,FALSE,TRUE
+SP-199,Oring Cover,Bearing & Seal,15500,20000,19,5,FALSE,TRUE
+SP-200,Oring Head Beat,Bearing & Seal,15500,20000,12,3,FALSE,TRUE
+SP-201,Oring Klep,Bearing & Seal,15500,20000,23,6,FALSE,TRUE
+SP-202,Oring Pulley Beat,Bearing & Seal,15500,20000,10,3,FALSE,TRUE
+SP-203,Paking Bulat SOC,Mesin & Gasket,18500,25000,21,5,FALSE,TRUE
+SP-204,Paking CVT,Mesin & Gasket,18500,25000,21,5,FALSE,TRUE
+SP-205,Paking Gardan,Mesin & Gasket,18500,25000,21,5,FALSE,TRUE
+SP-206,Paking Head KZR,Mesin & Gasket,18500,25000,22,6,FALSE,TRUE
+SP-207,Paking Kertas,Mesin & Gasket,18500,25000,24,6,FALSE,TRUE
+SP-208,Paking Knalpot,Mesin & Gasket,18500,25000,11,3,FALSE,TRUE
+SP-209,Paking Kopling,Mesin & Gasket,18500,25000,26,6,FALSE,TRUE
+SP-210,Panel Depan Vario,Knalpot & Body,74000,95000,17,4,FALSE,TRUE
+SP-211,Panel Meter Digital,Kelistrikan,257500,350000,19,5,FALSE,TRUE
+SP-212,Payung Klep,Mesin & Gasket,42000,55000,23,6,FALSE,TRUE
+SP-213,Pelampung Tangki,Filter & Bahan Bakar,48500,65000,19,5,FALSE,TRUE
+SP-214,Pentil Ban,Ban & Roda,7500,10000,21,5,FALSE,TRUE
+SP-215,Per CVT,CVT & Transmisi,43000,55000,18,4,FALSE,TRUE
+SP-216,Per Honda,Aksesoris & Baut,8000,10000,17,4,FALSE,TRUE
+SP-217,Per Kopling,CVT & Transmisi,34000,45000,19,5,FALSE,TRUE
+SP-218,Per Lampu Sein,Aksesoris & Baut,7500,10000,20,5,FALSE,TRUE
+SP-219,Per Pedal Rem,Sistem Rem,9000,12000,18,4,FALSE,TRUE
+SP-220,Per Roda,Aksesoris & Baut,7500,10000,15,4,FALSE,TRUE
+SP-221,Per Shock,Shockbreaker & Kaki,43000,55000,19,5,FALSE,TRUE
+SP-222,Per Shock KZL,Shockbreaker & Kaki,41500,55000,14,4,FALSE,TRUE
+SP-223,Piringan Karisma,Sistem Rem,101500,135000,25,6,FALSE,TRUE
+SP-224,Pompa Bensin,Filter & Bahan Bakar,202500,265000,14,4,FALSE,TRUE
+SP-225,Rantai Keteng Supra,Mesin & Gasket,54500,75000,22,6,FALSE,TRUE
+SP-226,Rantai Roda 428H,CVT & Transmisi,71500,95000,30,8,FALSE,TRUE
+SP-227,Rantai Roda KMC,CVT & Transmisi,71500,95000,27,7,FALSE,TRUE
+SP-228,Relay Aspira,Kelistrikan,23000,30000,28,7,FALSE,TRUE
+SP-229,Relay Kunci,Kelistrikan,22000,30000,21,5,FALSE,TRUE
+SP-230,Ring,Aksesoris & Baut,8000,10000,29,7,FALSE,TRUE
+SP-231,Ring Komstir,Bearing & Seal,11000,15000,18,4,FALSE,TRUE
+SP-232,Ring Rumah Roller,CVT & Transmisi,11000,15000,23,6,FALSE,TRUE
+SP-233,Roller Genio,CVT & Transmisi,34000,45000,17,4,FALSE,TRUE
+SP-234,Roller Kitaco,CVT & Transmisi,49500,65000,24,6,FALSE,TRUE
+SP-235,Roller Mio,CVT & Transmisi,33000,45000,12,3,FALSE,TRUE
+SP-236,Roller NMAX,CVT & Transmisi,47500,65000,12,3,FALSE,TRUE
+SP-237,Roller Scoopy,CVT & Transmisi,35000,45000,21,5,FALSE,TRUE
+SP-238,Rumah Plat,Aksesoris & Baut,18500,25000,24,6,FALSE,TRUE
+SP-239,Rumah Sekring,Kelistrikan,19000,25000,20,5,FALSE,TRUE
+SP-240,Saklar Kanan Supra,Kelistrikan,19000,25000,24,6,FALSE,TRUE
+SP-241,Sambungan Spion,Aksesoris & Baut,13500,18000,17,4,FALSE,TRUE
+SP-242,Seal Kruk As Aerox,Bearing & Seal,15000,20000,31,8,FALSE,TRUE
+SP-243,Seal Magnet,Bearing & Seal,15000,20000,20,5,FALSE,TRUE
+SP-244,Seal Master,Sistem Rem,27000,35000,15,4,FALSE,TRUE
+SP-245,Seal Master Belakang,Sistem Rem,25500,35000,23,6,FALSE,TRUE
+SP-246,Seal Pulley,CVT & Transmisi,15500,20000,10,3,FALSE,TRUE
+SP-247,Selang Aki,Kelistrikan,7500,10000,16,4,FALSE,TRUE
+SP-248,Selang Bensin,Filter & Bahan Bakar,11000,15000,10,3,FALSE,TRUE
+SP-249,Selang Radiator,Mesin & Gasket,34000,45000,25,6,FALSE,TRUE
+SP-250,Selang Rem,Sistem Rem,48000,65000,16,4,FALSE,TRUE
+SP-251,Selongsong Gas,Aksesoris & Baut,22000,30000,24,6,FALSE,TRUE
+SP-252,Sensor Speed,Kelistrikan,95500,125000,20,5,FALSE,TRUE
+SP-253,Setelan Rantai,CVT & Transmisi,14500,20000,16,4,FALSE,TRUE
+SP-254,Shock As Mio,Shockbreaker & Kaki,86000,115000,12,3,FALSE,TRUE
+SP-255,Shock Belakang,Shockbreaker & Kaki,206500,265000,24,6,FALSE,TRUE
+SP-256,Shock Belakang YMH,Shockbreaker & Kaki,206500,265000,24,6,FALSE,TRUE
+SP-257,Silincer Knalpot,Knalpot & Body,177500,245000,20,5,FALSE,TRUE
+SP-258,Slider,CVT & Transmisi,18500,25000,25,6,FALSE,TRUE
+SP-259,Slider CVT,CVT & Transmisi,18500,25000,25,6,FALSE,TRUE
+SP-260,Soket Kanan,Kelistrikan,19500,25000,28,7,FALSE,TRUE
+SP-261,Spidometer Assy,Kelistrikan,270500,350000,21,5,FALSE,TRUE
+SP-262,Spion,Aksesoris & Baut,35000,45000,25,6,FALSE,TRUE
+SP-263,Spull Mio,Kelistrikan,178000,240000,27,7,FALSE,TRUE
+SP-264,Spull Vario,Kelistrikan,175000,240000,10,3,FALSE,TRUE
+SP-265,Standar Samping,Shockbreaker & Kaki,34500,45000,25,6,FALSE,TRUE
+SP-266,Standar Tengah,Shockbreaker & Kaki,72500,95000,21,5,FALSE,TRUE
+SP-267,Stang Seher,Mesin & Gasket,162500,215000,16,4,FALSE,TRUE
+SP-268,Stang Setir Motor,Aksesoris & Baut,89500,115000,16,4,FALSE,TRUE
+SP-269,Switch Rem,Kelistrikan,19000,25000,16,4,FALSE,TRUE
+SP-270,Switch Rem Kiri PCX,Kelistrikan,18000,25000,26,6,FALSE,TRUE
+SP-271,Switch Starter,Kelistrikan,19000,25000,32,8,FALSE,TRUE
+SP-272,Tali Gas Federal,Filter & Bahan Bakar,26000,35000,37,9,FALSE,TRUE
+SP-273,Tali Gas Mio FDR,Filter & Bahan Bakar,26500,35000,15,4,FALSE,TRUE
+SP-274,Tali Kopling,CVT & Transmisi,31000,40000,15,4,FALSE,TRUE
+SP-275,Tali Rem,Sistem Rem,25500,35000,11,3,FALSE,TRUE
+SP-276,Tameng Knalpot,Knalpot & Body,32500,45000,20,5,FALSE,TRUE
+SP-277,Tensioner Keteng,Mesin & Gasket,47000,65000,16,4,FALSE,TRUE
+SP-278,Tombol Sein,Kelistrikan,19000,25000,36,9,FALSE,TRUE
+SP-279,Tombol Sein KYM,Kelistrikan,18500,25000,24,6,FALSE,TRUE
+SP-280,Tonjokan Keteng,Mesin & Gasket,49000,65000,14,4,FALSE,TRUE
+SP-281,Top Set Asta,Mesin & Gasket,49500,65000,24,6,FALSE,TRUE
+SP-282,Top Set Gasket,Mesin & Gasket,47500,65000,22,6,FALSE,TRUE
+SP-283,Top Set K44,Mesin & Gasket,49500,65000,11,3,FALSE,TRUE
+SP-284,Top Set V125,Mesin & Gasket,48000,65000,28,7,FALSE,TRUE
+SP-285,Tutup As,Aksesoris & Baut,7500,10000,35,9,FALSE,TRUE
+SP-286,Tutup As Shock,Shockbreaker & Kaki,13500,18000,15,4,FALSE,TRUE
+SP-287,Tutup Filter,Filter & Bahan Bakar,58000,75000,19,5,FALSE,TRUE
+SP-288,Tutup Oli,Oli & Cairan,11000,15000,27,7,FALSE,TRUE
+SP-289,Tutup Rantai Keteng,Mesin & Gasket,18500,25000,15,4,FALSE,TRUE
+SP-290,Tutup Roller Vario,CVT & Transmisi,26000,35000,17,4,FALSE,TRUE
+SP-291,Vanbelt Beat FI,CVT & Transmisi,90000,125000,25,6,FALSE,TRUE
+SP-292,Vanbelt Mio J,CVT & Transmisi,96000,125000,14,4,FALSE,TRUE
+SP-293,Vanbelt Racing,CVT & Transmisi,117500,155000,28,7,FALSE,TRUE
+SP-294,V-Belt,CVT & Transmisi,92000,125000,13,3,FALSE,TRUE
+SP-295,V-Belt Extreme,CVT & Transmisi,118500,155000,24,6,FALSE,TRUE
+SP-296,V-Belt Freego,CVT & Transmisi,94000,125000,20,5,FALSE,TRUE
+SP-297,V-Belt KT,CVT & Transmisi,93000,125000,14,4,FALSE,TRUE
+SP-298,V-Belt Mio/Fino,CVT & Transmisi,90000,125000,35,9,FALSE,TRUE
+SP-299,V-Belt Mitsuboshi,CVT & Transmisi,112500,155000,34,8,FALSE,TRUE
+SP-300,V-Belt Only,CVT & Transmisi,96500,125000,22,6,FALSE,TRUE
+SP-301,V-Belt PCX,CVT & Transmisi,120000,155000,14,4,FALSE,TRUE
+SP-302,Water Pump Vixion,Mesin & Gasket,177000,235000,18,4,FALSE,TRUE
+JS-001,Jasa Ganti Oli / Tambal Ban,Jasa Servis,,10000,0,0,TRUE,TRUE
+JS-002,Jasa Pasang Kampas Rem / Busi / Lampu,Jasa Servis,,15000,0,0,TRUE,TRUE
+JS-003,Jasa Ganti Ban Luar / Dalam,Jasa Servis,,20000,0,0,TRUE,TRUE
+JS-004,Jasa Servis Ringan / Tune Up,Jasa Servis,,45000,0,0,TRUE,TRUE
+JS-005,Jasa Servis CVT Lengkap,Jasa Servis,,55000,0,0,TRUE,TRUE
+JS-006,Jasa Servis Karburator / Injeksi,Jasa Servis,,65000,0,0,TRUE,TRUE
+JS-007,Jasa Ganti Rantai / Gear Set / Komstir,Jasa Servis,,50000,0,0,TRUE,TRUE
+JS-008,Jasa Bongkar Pasang Shockbreaker,Jasa Servis,,60000,0,0,TRUE,TRUE
+JS-009,Jasa Turun Mesin / Overhaul,Jasa Servis,,250000,0,0,TRUE,TRUE
+JS-010,Jasa Perbaikan Kelistrikan / Kabel Body,Jasa Servis,,75000,0,0,TRUE,TRUE

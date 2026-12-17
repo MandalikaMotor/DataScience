@@ -1,0 +1,383 @@
+kode_part,tipe,jumlah,tanggal,keterangan
+SP-001,masuk,18,2024-12-28,Stok awal dari supplier
+SP-002,masuk,27,2024-12-28,Stok awal dari supplier
+SP-003,masuk,18,2024-12-28,Stok awal dari supplier
+SP-004,masuk,24,2024-12-28,Stok awal dari supplier
+SP-005,masuk,16,2024-12-28,Stok awal dari supplier
+SP-006,masuk,25,2024-12-28,Stok awal dari supplier
+SP-007,masuk,27,2024-12-28,Stok awal dari supplier
+SP-008,masuk,27,2024-12-28,Stok awal dari supplier
+SP-009,masuk,16,2024-12-28,Stok awal dari supplier
+SP-010,masuk,10,2024-12-28,Stok awal dari supplier
+SP-011,masuk,10,2024-12-28,Stok awal dari supplier
+SP-012,masuk,12,2024-12-28,Stok awal dari supplier
+SP-013,masuk,19,2024-12-28,Stok awal dari supplier
+SP-014,masuk,21,2024-12-28,Stok awal dari supplier
+SP-015,masuk,20,2024-12-28,Stok awal dari supplier
+SP-016,masuk,23,2024-12-28,Stok awal dari supplier
+SP-017,masuk,26,2024-12-28,Stok awal dari supplier
+SP-018,masuk,13,2024-12-28,Stok awal dari supplier
+SP-019,masuk,19,2024-12-28,Stok awal dari supplier
+SP-020,masuk,20,2024-12-28,Stok awal dari supplier
+SP-021,masuk,12,2024-12-28,Stok awal dari supplier
+SP-022,masuk,23,2024-12-28,Stok awal dari supplier
+SP-023,masuk,13,2024-12-28,Stok awal dari supplier
+SP-024,masuk,11,2024-12-28,Stok awal dari supplier
+SP-025,masuk,29,2024-12-28,Stok awal dari supplier
+SP-026,masuk,20,2024-12-28,Stok awal dari supplier
+SP-027,masuk,26,2024-12-28,Stok awal dari supplier
+SP-028,masuk,23,2024-12-28,Stok awal dari supplier
+SP-029,masuk,24,2024-12-28,Stok awal dari supplier
+SP-030,masuk,25,2024-12-28,Stok awal dari supplier
+SP-031,masuk,23,2024-12-28,Stok awal dari supplier
+SP-032,masuk,13,2024-12-28,Stok awal dari supplier
+SP-033,masuk,28,2024-12-28,Stok awal dari supplier
+SP-034,masuk,27,2024-12-28,Stok awal dari supplier
+SP-035,masuk,17,2024-12-28,Stok awal dari supplier
+SP-036,masuk,35,2024-12-28,Stok awal dari supplier
+SP-037,masuk,19,2024-12-28,Stok awal dari supplier
+SP-038,masuk,22,2024-12-28,Stok awal dari supplier
+SP-039,masuk,20,2024-12-28,Stok awal dari supplier
+SP-040,masuk,22,2024-12-28,Stok awal dari supplier
+SP-041,masuk,23,2024-12-28,Stok awal dari supplier
+SP-042,masuk,26,2024-12-28,Stok awal dari supplier
+SP-043,masuk,27,2024-12-28,Stok awal dari supplier
+SP-044,masuk,23,2024-12-28,Stok awal dari supplier
+SP-045,masuk,22,2024-12-28,Stok awal dari supplier
+SP-046,masuk,5,2024-12-28,Stok awal dari supplier
+SP-047,masuk,16,2024-12-28,Stok awal dari supplier
+SP-048,masuk,32,2024-12-28,Stok awal dari supplier
+SP-049,masuk,28,2024-12-28,Stok awal dari supplier
+SP-050,masuk,21,2024-12-28,Stok awal dari supplier
+SP-051,masuk,22,2024-12-28,Stok awal dari supplier
+SP-052,masuk,22,2024-12-28,Stok awal dari supplier
+SP-053,masuk,30,2024-12-28,Stok awal dari supplier
+SP-054,masuk,28,2024-12-28,Stok awal dari supplier
+SP-055,masuk,21,2024-12-28,Stok awal dari supplier
+SP-056,masuk,18,2024-12-28,Stok awal dari supplier
+SP-057,masuk,19,2024-12-28,Stok awal dari supplier
+SP-058,masuk,28,2024-12-28,Stok awal dari supplier
+SP-059,masuk,17,2024-12-28,Stok awal dari supplier
+SP-060,masuk,29,2024-12-28,Stok awal dari supplier
+SP-061,masuk,20,2024-12-30,Stok awal dari supplier
+SP-062,masuk,31,2024-12-30,Stok awal dari supplier
+SP-063,masuk,17,2024-12-30,Stok awal dari supplier
+SP-064,masuk,17,2024-12-30,Stok awal dari supplier
+SP-065,masuk,20,2024-12-30,Stok awal dari supplier
+SP-066,masuk,27,2024-12-30,Stok awal dari supplier
+SP-067,masuk,25,2024-12-30,Stok awal dari supplier
+SP-068,masuk,19,2024-12-30,Stok awal dari supplier
+SP-069,masuk,19,2024-12-30,Stok awal dari supplier
+SP-070,masuk,22,2024-12-30,Stok awal dari supplier
+SP-071,masuk,25,2024-12-30,Stok awal dari supplier
+SP-072,masuk,32,2024-12-30,Stok awal dari supplier
+SP-073,masuk,12,2024-12-30,Stok awal dari supplier
+SP-074,masuk,18,2024-12-30,Stok awal dari supplier
+SP-075,masuk,18,2024-12-30,Stok awal dari supplier
+SP-076,masuk,12,2024-12-30,Stok awal dari supplier
+SP-077,masuk,23,2024-12-30,Stok awal dari supplier
+SP-078,masuk,17,2024-12-30,Stok awal dari supplier
+SP-079,masuk,30,2024-12-30,Stok awal dari supplier
+SP-080,masuk,15,2024-12-30,Stok awal dari supplier
+SP-081,masuk,30,2024-12-30,Stok awal dari supplier
+SP-082,masuk,19,2024-12-30,Stok awal dari supplier
+SP-083,masuk,27,2024-12-30,Stok awal dari supplier
+SP-084,masuk,22,2024-12-30,Stok awal dari supplier
+SP-085,masuk,14,2024-12-30,Stok awal dari supplier
+SP-086,masuk,29,2024-12-30,Stok awal dari supplier
+SP-087,masuk,20,2024-12-30,Stok awal dari supplier
+SP-088,masuk,21,2024-12-30,Stok awal dari supplier
+SP-089,masuk,16,2024-12-30,Stok awal dari supplier
+SP-090,masuk,33,2024-12-30,Stok awal dari supplier
+SP-091,masuk,15,2024-12-30,Stok awal dari supplier
+SP-092,masuk,20,2024-12-30,Stok awal dari supplier
+SP-093,masuk,20,2024-12-30,Stok awal dari supplier
+SP-094,masuk,15,2024-12-30,Stok awal dari supplier
+SP-095,masuk,24,2024-12-30,Stok awal dari supplier
+SP-096,masuk,20,2024-12-30,Stok awal dari supplier
+SP-097,masuk,18,2024-12-30,Stok awal dari supplier
+SP-098,masuk,18,2024-12-30,Stok awal dari supplier
+SP-099,masuk,19,2024-12-30,Stok awal dari supplier
+SP-100,masuk,13,2024-12-30,Stok awal dari supplier
+SP-101,masuk,25,2024-12-30,Stok awal dari supplier
+SP-102,masuk,15,2024-12-30,Stok awal dari supplier
+SP-103,masuk,23,2024-12-30,Stok awal dari supplier
+SP-104,masuk,14,2024-12-30,Stok awal dari supplier
+SP-105,masuk,28,2024-12-30,Stok awal dari supplier
+SP-106,masuk,15,2024-12-30,Stok awal dari supplier
+SP-107,masuk,10,2024-12-30,Stok awal dari supplier
+SP-108,masuk,24,2024-12-30,Stok awal dari supplier
+SP-109,masuk,28,2024-12-30,Stok awal dari supplier
+SP-110,masuk,24,2024-12-30,Stok awal dari supplier
+SP-111,masuk,16,2024-12-30,Stok awal dari supplier
+SP-112,masuk,23,2024-12-30,Stok awal dari supplier
+SP-113,masuk,21,2024-12-30,Stok awal dari supplier
+SP-114,masuk,25,2024-12-30,Stok awal dari supplier
+SP-115,masuk,18,2024-12-30,Stok awal dari supplier
+SP-116,masuk,20,2024-12-30,Stok awal dari supplier
+SP-117,masuk,30,2024-12-30,Stok awal dari supplier
+SP-118,masuk,27,2024-12-30,Stok awal dari supplier
+SP-119,masuk,18,2024-12-30,Stok awal dari supplier
+SP-120,masuk,21,2024-12-30,Stok awal dari supplier
+SP-121,masuk,14,2025-01-03,Beli dari supplier
+SP-122,masuk,13,2025-01-03,Beli dari supplier
+SP-123,masuk,22,2025-01-03,Beli dari supplier
+SP-124,masuk,28,2025-01-03,Beli dari supplier
+SP-125,masuk,33,2025-01-03,Beli dari supplier
+SP-126,masuk,26,2025-01-03,Beli dari supplier
+SP-127,masuk,25,2025-01-03,Beli dari supplier
+SP-128,masuk,20,2025-01-03,Beli dari supplier
+SP-129,masuk,15,2025-01-03,Beli dari supplier
+SP-130,masuk,21,2025-01-03,Beli dari supplier
+SP-131,masuk,26,2025-01-03,Beli dari supplier
+SP-132,masuk,28,2025-01-03,Beli dari supplier
+SP-133,masuk,21,2025-01-03,Beli dari supplier
+SP-134,masuk,21,2025-01-03,Beli dari supplier
+SP-135,masuk,19,2025-01-03,Beli dari supplier
+SP-136,masuk,22,2025-01-03,Beli dari supplier
+SP-137,masuk,27,2025-01-03,Beli dari supplier
+SP-138,masuk,24,2025-01-03,Beli dari supplier
+SP-139,masuk,12,2025-01-03,Beli dari supplier
+SP-140,masuk,15,2025-01-03,Beli dari supplier
+SP-141,masuk,20,2025-01-03,Beli dari supplier
+SP-142,masuk,25,2025-01-03,Beli dari supplier
+SP-143,masuk,26,2025-01-03,Beli dari supplier
+SP-144,masuk,17,2025-01-03,Beli dari supplier
+SP-145,masuk,32,2025-01-03,Beli dari supplier
+SP-146,masuk,20,2025-01-03,Beli dari supplier
+SP-147,masuk,21,2025-01-03,Beli dari supplier
+SP-148,masuk,20,2025-01-03,Beli dari supplier
+SP-149,masuk,12,2025-01-03,Beli dari supplier
+SP-150,masuk,21,2025-01-03,Beli dari supplier
+SP-151,masuk,13,2025-01-03,Beli dari supplier
+SP-152,masuk,32,2025-01-03,Beli dari supplier
+SP-153,masuk,23,2025-01-03,Beli dari supplier
+SP-154,masuk,32,2025-01-03,Beli dari supplier
+SP-155,masuk,19,2025-01-03,Beli dari supplier
+SP-156,masuk,27,2025-01-03,Beli dari supplier
+SP-157,masuk,21,2025-01-03,Beli dari supplier
+SP-158,masuk,15,2025-01-03,Beli dari supplier
+SP-159,masuk,23,2025-01-03,Beli dari supplier
+SP-160,masuk,31,2025-01-03,Beli dari supplier
+SP-161,masuk,25,2025-01-05,Beli dari supplier
+SP-162,masuk,10,2025-01-05,Beli dari supplier
+SP-163,masuk,21,2025-01-05,Beli dari supplier
+SP-164,masuk,21,2025-01-05,Beli dari supplier
+SP-165,masuk,18,2025-01-05,Beli dari supplier
+SP-166,masuk,23,2025-01-05,Beli dari supplier
+SP-167,masuk,24,2025-01-05,Beli dari supplier
+SP-168,masuk,18,2025-01-05,Beli dari supplier
+SP-169,masuk,13,2025-01-05,Beli dari supplier
+SP-170,masuk,27,2025-01-05,Beli dari supplier
+SP-171,masuk,23,2025-01-05,Beli dari supplier
+SP-172,masuk,17,2025-01-05,Beli dari supplier
+SP-173,masuk,14,2025-01-05,Beli dari supplier
+SP-174,masuk,20,2025-01-05,Beli dari supplier
+SP-175,masuk,14,2025-01-05,Beli dari supplier
+SP-176,masuk,23,2025-01-05,Beli dari supplier
+SP-177,masuk,19,2025-01-05,Beli dari supplier
+SP-178,masuk,18,2025-01-05,Beli dari supplier
+SP-179,masuk,24,2025-01-05,Beli dari supplier
+SP-180,masuk,16,2025-01-05,Beli dari supplier
+SP-181,masuk,29,2025-01-05,Beli dari supplier
+SP-182,masuk,25,2025-01-05,Beli dari supplier
+SP-183,masuk,23,2025-01-05,Beli dari supplier
+SP-184,masuk,20,2025-01-05,Beli dari supplier
+SP-185,masuk,26,2025-01-05,Beli dari supplier
+SP-186,masuk,10,2025-01-05,Beli dari supplier
+SP-187,masuk,32,2025-01-05,Beli dari supplier
+SP-188,masuk,30,2025-01-05,Beli dari supplier
+SP-189,masuk,20,2025-01-05,Beli dari supplier
+SP-190,masuk,22,2025-01-05,Beli dari supplier
+SP-191,masuk,11,2025-01-05,Beli dari supplier
+SP-192,masuk,23,2025-01-05,Beli dari supplier
+SP-193,masuk,25,2025-01-05,Beli dari supplier
+SP-194,masuk,19,2025-01-05,Beli dari supplier
+SP-195,masuk,19,2025-01-05,Beli dari supplier
+SP-196,masuk,14,2025-01-05,Beli dari supplier
+SP-197,masuk,24,2025-01-05,Beli dari supplier
+SP-198,masuk,13,2025-01-05,Beli dari supplier
+SP-199,masuk,19,2025-01-05,Beli dari supplier
+SP-200,masuk,12,2025-01-05,Beli dari supplier
+SP-201,masuk,23,2025-01-08,Beli dari supplier
+SP-202,masuk,10,2025-01-08,Beli dari supplier
+SP-203,masuk,21,2025-01-08,Beli dari supplier
+SP-204,masuk,21,2025-01-08,Beli dari supplier
+SP-205,masuk,21,2025-01-08,Beli dari supplier
+SP-206,masuk,22,2025-01-08,Beli dari supplier
+SP-207,masuk,24,2025-01-08,Beli dari supplier
+SP-208,masuk,11,2025-01-08,Beli dari supplier
+SP-209,masuk,26,2025-01-08,Beli dari supplier
+SP-210,masuk,17,2025-01-08,Beli dari supplier
+SP-211,masuk,19,2025-01-08,Beli dari supplier
+SP-212,masuk,23,2025-01-08,Beli dari supplier
+SP-213,masuk,19,2025-01-08,Beli dari supplier
+SP-214,masuk,21,2025-01-08,Beli dari supplier
+SP-215,masuk,18,2025-01-08,Beli dari supplier
+SP-216,masuk,17,2025-01-08,Beli dari supplier
+SP-217,masuk,19,2025-01-08,Beli dari supplier
+SP-218,masuk,20,2025-01-08,Beli dari supplier
+SP-219,masuk,18,2025-01-08,Beli dari supplier
+SP-220,masuk,15,2025-01-08,Beli dari supplier
+SP-221,masuk,19,2025-01-08,Beli dari supplier
+SP-222,masuk,14,2025-01-08,Beli dari supplier
+SP-223,masuk,25,2025-01-08,Beli dari supplier
+SP-224,masuk,14,2025-01-08,Beli dari supplier
+SP-225,masuk,22,2025-01-08,Beli dari supplier
+SP-226,masuk,30,2025-01-08,Beli dari supplier
+SP-227,masuk,27,2025-01-08,Beli dari supplier
+SP-228,masuk,28,2025-01-08,Beli dari supplier
+SP-229,masuk,21,2025-01-08,Beli dari supplier
+SP-230,masuk,29,2025-01-08,Beli dari supplier
+SP-231,masuk,18,2025-01-08,Beli dari supplier
+SP-232,masuk,23,2025-01-08,Beli dari supplier
+SP-233,masuk,17,2025-01-08,Beli dari supplier
+SP-234,masuk,24,2025-01-08,Beli dari supplier
+SP-235,masuk,12,2025-01-08,Beli dari supplier
+SP-236,masuk,12,2025-01-08,Beli dari supplier
+SP-237,masuk,21,2025-01-08,Beli dari supplier
+SP-238,masuk,24,2025-01-08,Beli dari supplier
+SP-239,masuk,20,2025-01-08,Beli dari supplier
+SP-240,masuk,24,2025-01-08,Beli dari supplier
+SP-241,masuk,17,2025-01-08,Beli dari supplier
+SP-242,masuk,31,2025-01-08,Beli dari supplier
+SP-243,masuk,20,2025-01-08,Beli dari supplier
+SP-244,masuk,15,2025-01-08,Beli dari supplier
+SP-245,masuk,23,2025-01-08,Beli dari supplier
+SP-246,masuk,10,2025-01-08,Beli dari supplier
+SP-247,masuk,16,2025-01-08,Beli dari supplier
+SP-248,masuk,10,2025-01-08,Beli dari supplier
+SP-249,masuk,25,2025-01-08,Beli dari supplier
+SP-250,masuk,16,2025-01-08,Beli dari supplier
+SP-251,masuk,24,2025-01-12,Beli dari supplier
+SP-252,masuk,20,2025-01-12,Beli dari supplier
+SP-253,masuk,16,2025-01-12,Beli dari supplier
+SP-254,masuk,12,2025-01-12,Beli dari supplier
+SP-255,masuk,24,2025-01-12,Beli dari supplier
+SP-256,masuk,24,2025-01-12,Beli dari supplier
+SP-257,masuk,20,2025-01-12,Beli dari supplier
+SP-258,masuk,25,2025-01-12,Beli dari supplier
+SP-259,masuk,25,2025-01-12,Beli dari supplier
+SP-260,masuk,28,2025-01-12,Beli dari supplier
+SP-261,masuk,21,2025-01-12,Beli dari supplier
+SP-262,masuk,25,2025-01-12,Beli dari supplier
+SP-263,masuk,27,2025-01-12,Beli dari supplier
+SP-264,masuk,10,2025-01-12,Beli dari supplier
+SP-265,masuk,25,2025-01-12,Beli dari supplier
+SP-266,masuk,21,2025-01-12,Beli dari supplier
+SP-267,masuk,16,2025-01-12,Beli dari supplier
+SP-268,masuk,16,2025-01-12,Beli dari supplier
+SP-269,masuk,16,2025-01-12,Beli dari supplier
+SP-270,masuk,26,2025-01-12,Beli dari supplier
+SP-271,masuk,32,2025-01-12,Beli dari supplier
+SP-272,masuk,37,2025-01-12,Beli dari supplier
+SP-273,masuk,15,2025-01-12,Beli dari supplier
+SP-274,masuk,15,2025-01-12,Beli dari supplier
+SP-275,masuk,11,2025-01-12,Beli dari supplier
+SP-276,masuk,20,2025-01-12,Beli dari supplier
+SP-277,masuk,16,2025-01-12,Beli dari supplier
+SP-278,masuk,36,2025-01-12,Beli dari supplier
+SP-279,masuk,24,2025-01-12,Beli dari supplier
+SP-280,masuk,14,2025-01-12,Beli dari supplier
+SP-281,masuk,24,2025-01-12,Beli dari supplier
+SP-282,masuk,22,2025-01-12,Beli dari supplier
+SP-283,masuk,11,2025-01-12,Beli dari supplier
+SP-284,masuk,28,2025-01-12,Beli dari supplier
+SP-285,masuk,35,2025-01-12,Beli dari supplier
+SP-286,masuk,15,2025-01-12,Beli dari supplier
+SP-287,masuk,19,2025-01-12,Beli dari supplier
+SP-288,masuk,27,2025-01-12,Beli dari supplier
+SP-289,masuk,15,2025-01-12,Beli dari supplier
+SP-290,masuk,17,2025-01-12,Beli dari supplier
+SP-291,masuk,25,2025-01-12,Beli dari supplier
+SP-292,masuk,14,2025-01-12,Beli dari supplier
+SP-293,masuk,28,2025-01-12,Beli dari supplier
+SP-294,masuk,13,2025-01-12,Beli dari supplier
+SP-295,masuk,24,2025-01-12,Beli dari supplier
+SP-296,masuk,20,2025-01-12,Beli dari supplier
+SP-297,masuk,14,2025-01-12,Beli dari supplier
+SP-298,masuk,35,2025-01-12,Beli dari supplier
+SP-299,masuk,34,2025-01-12,Beli dari supplier
+SP-300,masuk,22,2025-01-12,Beli dari supplier
+SP-301,masuk,14,2025-01-12,Beli dari supplier
+SP-302,masuk,18,2025-01-12,Beli dari supplier
+SP-190,masuk,24,2025-02-12,Restock bulanan dari supplier
+SP-191,masuk,20,2025-02-12,Restock bulanan dari supplier
+SP-194,masuk,24,2025-02-12,Restock bulanan dari supplier
+SP-066,masuk,30,2025-02-12,Restock bulanan dari supplier
+SP-126,masuk,25,2025-02-12,Restock bulanan dari supplier
+SP-012,masuk,20,2025-02-12,Restock bulanan dari supplier
+SP-192,masuk,24,2025-03-15,Restock bulanan dari supplier
+SP-196,masuk,20,2025-03-15,Restock bulanan dari supplier
+SP-072,masuk,30,2025-03-15,Restock bulanan dari supplier
+SP-128,masuk,20,2025-03-15,Restock bulanan dari supplier
+SP-092,masuk,20,2025-03-15,Restock bulanan dari supplier
+SP-291,masuk,25,2025-03-15,Restock bulanan dari supplier
+SP-193,masuk,20,2025-04-10,Restock bulanan dari supplier
+SP-195,masuk,20,2025-04-10,Restock bulanan dari supplier
+SP-069,masuk,25,2025-04-10,Restock bulanan dari supplier
+SP-133,masuk,20,2025-04-10,Restock bulanan dari supplier
+SP-019,masuk,15,2025-04-10,Restock bulanan dari supplier
+SP-050,masuk,20,2025-04-10,Restock bulanan dari supplier
+SP-190,masuk,24,2025-05-14,Restock bulanan dari supplier
+SP-191,masuk,24,2025-05-14,Restock bulanan dari supplier
+SP-067,masuk,20,2025-05-14,Restock bulanan dari supplier
+SP-134,masuk,20,2025-05-14,Restock bulanan dari supplier
+SP-116,masuk,15,2025-05-14,Restock bulanan dari supplier
+SP-090,masuk,30,2025-05-14,Restock bulanan dari supplier
+SP-194,masuk,24,2025-06-18,Restock bulanan dari supplier
+SP-196,masuk,20,2025-06-18,Restock bulanan dari supplier
+SP-071,masuk,25,2025-06-18,Restock bulanan dari supplier
+SP-130,masuk,20,2025-06-18,Restock bulanan dari supplier
+SP-021,masuk,15,2025-06-18,Restock bulanan dari supplier
+SP-038,masuk,20,2025-06-18,Restock bulanan dari supplier
+SP-192,masuk,24,2025-07-16,Restock bulanan dari supplier
+SP-193,masuk,20,2025-07-16,Restock bulanan dari supplier
+SP-066,masuk,30,2025-07-16,Restock bulanan dari supplier
+SP-132,masuk,25,2025-07-16,Restock bulanan dari supplier
+SP-298,masuk,25,2025-07-16,Restock bulanan dari supplier
+SP-053,masuk,30,2025-07-16,Restock bulanan dari supplier
+SP-190,masuk,24,2025-08-20,Restock bulanan dari supplier
+SP-191,masuk,24,2025-08-20,Restock bulanan dari supplier
+SP-072,masuk,30,2025-08-20,Restock bulanan dari supplier
+SP-127,masuk,25,2025-08-20,Restock bulanan dari supplier
+SP-013,masuk,20,2025-08-20,Restock bulanan dari supplier
+SP-095,masuk,20,2025-08-20,Restock bulanan dari supplier
+SP-194,masuk,24,2025-09-17,Restock bulanan dari supplier
+SP-195,masuk,20,2025-09-17,Restock bulanan dari supplier
+SP-070,masuk,20,2025-09-17,Restock bulanan dari supplier
+SP-136,masuk,20,2025-09-17,Restock bulanan dari supplier
+SP-299,masuk,25,2025-09-17,Restock bulanan dari supplier
+SP-182,masuk,25,2025-09-17,Restock bulanan dari supplier
+SP-192,masuk,24,2025-10-15,Restock bulanan dari supplier
+SP-196,masuk,20,2025-10-15,Restock bulanan dari supplier
+SP-066,masuk,30,2025-10-15,Restock bulanan dari supplier
+SP-126,masuk,25,2025-10-15,Restock bulanan dari supplier
+SP-023,masuk,15,2025-10-15,Restock bulanan dari supplier
+SP-091,masuk,15,2025-10-15,Restock bulanan dari supplier
+SP-190,masuk,24,2025-11-19,Restock bulanan dari supplier
+SP-191,masuk,24,2025-11-19,Restock bulanan dari supplier
+SP-069,masuk,25,2025-11-19,Restock bulanan dari supplier
+SP-131,masuk,20,2025-11-19,Restock bulanan dari supplier
+SP-291,masuk,25,2025-11-19,Restock bulanan dari supplier
+SP-059,masuk,20,2025-11-19,Restock bulanan dari supplier
+SP-027,penyesuaian,-2,2025-03-31,Selisih kurang stok opname Q1
+SP-066,penyesuaian,1,2025-03-31,Selisih lebih stok opname Q1
+SP-126,penyesuaian,-1,2025-03-31,Selisih kurang stok opname Q1
+SP-191,penyesuaian,-1,2025-03-31,Barang rusak saat penyimpanan
+SP-214,penyesuaian,3,2025-03-31,Penyesuaian fisik stok opname Q1
+SP-012,penyesuaian,-1,2025-06-30,Selisih kurang stok opname Q2
+SP-036,penyesuaian,2,2025-06-30,Selisih lebih stok opname Q2
+SP-053,penyesuaian,-2,2025-06-30,Bohlam pecah dalam kardus
+SP-194,penyesuaian,-1,2025-06-30,Kemasan oli bocor
+SP-285,penyesuaian,4,2025-06-30,Penyesuaian fisik stok opname Q2
+SP-029,penyesuaian,-3,2025-09-30,Selisih kurang stok opname Q3
+SP-071,penyesuaian,1,2025-09-30,Selisih lebih stok opname Q3
+SP-133,penyesuaian,-1,2025-09-30,Selisih kurang stok opname Q3
+SP-185,penyesuaian,-2,2025-09-30,Tube lem gasket mengeras
+SP-230,penyesuaian,5,2025-09-30,Penyesuaian fisik stok opname Q3
+SP-032,penyesuaian,-2,2025-12-31,Selisih kurang stok opname akhir tahun
+SP-072,penyesuaian,2,2025-12-31,Selisih lebih stok opname akhir tahun
+SP-128,penyesuaian,-1,2025-12-31,Selisih kurang stok opname akhir tahun
+SP-192,penyesuaian,1,2025-12-31,Selisih lebih stok opname akhir tahun
+SP-291,penyesuaian,-1,2025-12-31,Retur barang cacat produksi
